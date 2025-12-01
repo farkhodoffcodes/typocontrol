@@ -1,0 +1,5 @@
+{
+  "name": "TypoControl",
+  "description": "A dark-themed, interactive product landing page allowing users to control typography variables using a virtual hardware interface.",
+  "requestFramePermissions": []
+}
